@@ -712,13 +712,7 @@ This separates the application's public API from the representation used by the 
 
 ---
 
-# 11. API Documentation and Exception Handling
-
-## Swagger / OpenAPI
-
-API documentation describes available endpoints, parameters, request bodies, and responses.
-
-Swagger UI provides an interactive interface for exploring and testing APIs.
+# 11. API and Exception Handling
 
 ## Centralized Exception Handling
 
@@ -2172,7 +2166,7 @@ Java 21, Spring Boot, Spring MVC, dependency injection, inversion of control, Sp
 
 ## REST and Integration Engineering
 
-HTTP, JSON, CRUD APIs, status codes, path variables, query parameters, `RestTemplate`, external API communication, SDK integrations, and Swagger/OpenAPI documentation.
+HTTP, JSON, CRUD APIs, status codes, path variables, query parameters, `RestTemplate`, external API communication, and SDK integrations.
 
 ## Relational Database Engineering
 
